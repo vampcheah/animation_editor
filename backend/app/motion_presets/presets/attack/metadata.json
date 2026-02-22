@@ -1,0 +1,8 @@
+{
+  "name": "Attack",
+  "description": "Forward slash/punch attack motion",
+  "category": "combat",
+  "default_frames": 6,
+  "loopable": false,
+  "icon": "attack"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Death",
+  "description": "Character collapse and fall to ground",
+  "category": "state",
+  "default_frames": 4,
+  "loopable": false,
+  "icon": "death"
+}

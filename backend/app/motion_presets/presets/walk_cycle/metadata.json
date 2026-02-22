@@ -1,0 +1,8 @@
+{
+  "name": "Walk Cycle",
+  "description": "Standard bipedal walking animation loop",
+  "category": "locomotion",
+  "default_frames": 8,
+  "loopable": true,
+  "icon": "walk"
+}

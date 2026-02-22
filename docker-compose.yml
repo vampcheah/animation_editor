@@ -1,0 +1,22 @@
+services:
+  animation-editor:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "3000:80"
+    volumes:
+      - editor-data:/app/data
+    environment:
+      - DEFAULT_PROVIDER=${DEFAULT_PROVIDER:-comfyui}
+      - COMFYUI_BASE_URL=${COMFYUI_BASE_URL:-http://host.docker.internal:8188}
+      - REPLICATE_API_TOKEN=${REPLICATE_API_TOKEN:-}
+      - RUNPOD_API_KEY=${RUNPOD_API_KEY:-}
+      - RUNPOD_ENDPOINT_ID=${RUNPOD_ENDPOINT_ID:-}
+      - IMAGE_STORAGE_PATH=/app/data/images
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+volumes:
+  editor-data:

@@ -1,0 +1,8 @@
+{
+  "name": "Idle",
+  "description": "Subtle breathing/swaying idle animation",
+  "category": "idle",
+  "default_frames": 4,
+  "loopable": true,
+  "icon": "idle"
+}

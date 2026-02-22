@@ -1,0 +1,8 @@
+{
+  "name": "Jump",
+  "description": "Vertical jump with crouch and landing",
+  "category": "locomotion",
+  "default_frames": 5,
+  "loopable": false,
+  "icon": "jump"
+}
